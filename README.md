@@ -3,6 +3,10 @@
 WeatherView masaüstü uygulamasının (C# / Windows Forms) birebir web uyarlaması.
 Aynı özellikler, aynı arayüz düzeni ve aynı davranışlar; sadece web'e taşındı.
 
+> **Masaüstü sürümü:** [**WeatherView**](https://github.com/tahaakalin34/WeatherView) —
+> aynı uygulamanın C# / WinForms hali (SQLite, WebView2 haritası, `api_key.txt` ile
+> yerel API anahtarı).
+
 ## Özellikler
 
 - **Anlık Hava**: 81 Türk şehri için anlık hava durumu, hissedilen sıcaklık, nem,
